@@ -34,4 +34,4 @@ The project was built iteratively using Bolt.new's AI agent, with prompts refine
 - **Supabase** — database and edge function hosting
 - **Vercel** — production deployment
 - **GitHub** — version control and source hosting
-- nn
+
