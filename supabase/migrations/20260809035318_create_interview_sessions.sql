@@ -40,4 +40,4 @@ TO anon, authenticated USING (true) WITH CHECK (true);
 DROP POLICY IF EXISTS "anon_delete_sessions" ON interview_sessions;
 CREATE POLICY "anon_delete_sessions" ON interview_sessions FOR DELETE
 TO anon, authenticated USING (true);
-))
+
